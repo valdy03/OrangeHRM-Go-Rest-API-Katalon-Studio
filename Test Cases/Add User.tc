@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Positive Flow</description>
+   <name>Add User</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0568bdf5-59fd-4388-8d10-ba916a52e4a3</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>cdad4a30-d66e-40ca-859c-2f87c5a5a8f9</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>aec4b283-fa46-44cd-a477-13f870f25ecc</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>6063a8ad-539c-4b69-a9a9-320eefb2e7b6</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>8c7be0fe-82a5-46bd-959f-a93fbe855cc9</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>cdad4a30-d66e-40ca-859c-2f87c5a5a8f9</id>
+      <masked>false</masked>
+      <name>username</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>aec4b283-fa46-44cd-a477-13f870f25ecc</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>6063a8ad-539c-4b69-a9a9-320eefb2e7b6</id>
+      <masked>false</masked>
+      <name>username_add</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>8c7be0fe-82a5-46bd-959f-a93fbe855cc9</id>
+      <masked>false</masked>
+      <name>password_add</name>
+   </variable>
+</TestCaseEntity>

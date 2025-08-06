@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>blank pass &amp; username</description>
+   <name>Login Failed4</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>16658c13-eb2c-4801-8f03-8ca8643cf550</testCaseGuid>
+</TestCaseEntity>

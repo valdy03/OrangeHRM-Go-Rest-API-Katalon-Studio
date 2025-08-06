@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>API DELETE</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>cfd72d37-5748-4a15-9eb6-c525b24467d1</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>7d56d195-e8fd-4f9d-ad4b-78cf7beeeb93</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value></value>
+      </iterationEntity>
+      <testDataId>Data Files/Data_del</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId>7d56d195-e8fd-4f9d-ad4b-78cf7beeeb93</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>id_delete</value>
+      <variableId>ba4445e5-0411-45f8-9699-2e6eba7020c7</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>ba4445e5-0411-45f8-9699-2e6eba7020c7</id>
+      <masked>false</masked>
+      <name>id_delete</name>
+   </variable>
+</TestCaseEntity>

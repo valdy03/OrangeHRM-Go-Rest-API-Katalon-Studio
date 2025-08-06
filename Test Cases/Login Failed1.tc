@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Usename &amp; Password Wrong</description>
+   <name>Login Failed1</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4e74043e-5ed2-4263-9b91-5b31f3cc21bf</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>d1742fbd-0c8b-4205-87de-b26fd4975b78</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>d1742fbd-0c8b-4205-87de-b26fd4975b78</id>
+      <masked>false</masked>
+      <name>invalid</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Username Lengh &lt; 5</description>
+   <name>Add User Fail</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a8f487fb-2bc8-4250-bbd6-d983bf00d90d</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>4154a466-ae01-4f81-9e5b-68a472da4fac</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>08c95e9b-7452-41ec-a7a7-2f0c747708a2</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>57a0e14c-d8be-4ea6-bf09-dcb88c4982d9</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>72bda78f-5426-431c-b3d0-4630a2022e9d</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>4154a466-ae01-4f81-9e5b-68a472da4fac</id>
+      <masked>false</masked>
+      <name>username</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>08c95e9b-7452-41ec-a7a7-2f0c747708a2</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>57a0e14c-d8be-4ea6-bf09-dcb88c4982d9</id>
+      <masked>false</masked>
+      <name>username_add_invalid</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>72bda78f-5426-431c-b3d0-4630a2022e9d</id>
+      <masked>false</masked>
+      <name>variable_2</name>
+   </variable>
+</TestCaseEntity>
